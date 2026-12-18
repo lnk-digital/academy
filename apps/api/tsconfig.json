@@ -1,0 +1,12 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "types": ["@cloudflare/workers-types"],
+    "baseUrl": ".",
+    "paths": {
+      "@config/*": ["../../config/*"],
+      "@/*": ["./src/*"]
+    }
+  },
+  "include": ["src/**/*", "../../config/**/*", "drizzle.config.ts"]
+}

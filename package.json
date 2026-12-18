@@ -1,0 +1,25 @@
+{
+  "name": "academy-source",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modular, production-grade Core Academy SaaS Template on Cloudflare Serverless",
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:api": "npm.cmd --workspace=apps/api run dev",
+    "dev:web": "npm.cmd --workspace=apps/web run dev",
+    "typecheck": "npm.cmd --workspace=apps/api run typecheck && npm.cmd --workspace=apps/web run typecheck",
+    "build:web": "npm --workspace=apps/web run build",
+    "db:migrate:local": "npm.cmd --workspace=apps/api run db:migrate:local",
+    "seed:local": "npm.cmd --workspace=apps/api run seed:local",
+    "screenshots": "node scripts/capture-screenshots.mjs",
+    "qa:test": "node scripts/qa-test.mjs",
+    "qa:full": "node scripts/qa-full-suite.mjs",
+    "security:redteam": "node scripts/redteam-exploit.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.0"
+  }
+}

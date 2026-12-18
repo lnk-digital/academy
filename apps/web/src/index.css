@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-canvas: #FAF9F7;
+  --bg-surface: #FFFFFF;
+  --bg-subtle: #F3F0EC;
+  --text-primary: #1C1917;
+  --text-secondary: #57534E;
+  --text-muted: #8A837C;
+  --border-hairline: #E7E2DC;
+  --border-strong: #D4CCC3;
+  --accent-primary: #C25E2E;
+  --accent-primary-hover: #A94F24;
+  --accent-soft: #F8ECE6;
+  --accent-contrast: #FFFFFF;
+  --status-warning: #B45309;
+  --status-danger: #B91C1C;
+}
+
+.dark {
+  --bg-canvas: #141210;
+  --bg-surface: #1C1917;
+  --bg-subtle: #26221F;
+  --text-primary: #F5F2EE;
+  --text-secondary: #C7C0B8;
+  --text-muted: #8C847B;
+  --border-hairline: #2C2723;
+  --border-strong: #3D3630;
+  --accent-primary: #D47142;
+  --accent-primary-hover: #C25E2E;
+  --accent-soft: #2F2018;
+  --accent-contrast: #141210;
+  --status-warning: #D97706;
+  --status-danger: #DC2626;
+}
